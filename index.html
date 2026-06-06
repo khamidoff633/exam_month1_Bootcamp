@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1-month | EXAM</title>
+  <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body>
+
+
+  <!-- Movies Listni render qilish kerak ya'ni HTML taglari shu yerda yoziladi  -->
+
+  <template class="js-movies-temp">
+    <li class="movies-item">
+      <img class="js-movi-img"  src="https://image.tmdb.org/t/p/w500/xnopI5Xtky18MPhK40cZAGAOVeV.jpg" alt="movies image">
+      <h2 class="js-movi-title"></h2>
+      <h3 class="js-movi-overview">A boy is given the ability to become an adult superhero in times of need with a single magic word</h3>
+      <p class="js-movi-release_date">1553299200</p>
+      <p class="js-movi-genres">Action, Comedy, Fantasy</p>
+    </li>
+  </template>
+
+<header>Films</header>
+  <form class="js-form">
+    <input class="js-inp" type="text" placeholder="Search movies">
+    <button>Search</button>
+  </form>
+
+  <ul class="js-movi-list"></ul>
+
+  <script src="./films.js"></script>
+  <script src="./main.js"></script>
+  <script src="./tasks.js"></script>
+</body>
+</html>
